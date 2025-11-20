@@ -1,4 +1,4 @@
-# min
+
 ```mermaid
 flowchart TD
 A(Начало) --> B(Кипячение воды)
